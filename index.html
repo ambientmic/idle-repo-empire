@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Idle Repo Empire</title>
+  <meta name="description" content="Idle Repo Empire is an 8-bit idle tycoon game about collecting vehicles, restoring rare finds, timing auctions, hiring crew, and growing a repo empire.">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0d1117;
+      --panel: #151b24;
+      --panel-2: #10161f;
+      --line: #2b3542;
+      --gold: #ffd166;
+      --blue: #64d2ff;
+      --green: #48e58d;
+      --pink: #ff4fa3;
+      --text: #f8f3df;
+      --muted: #b8c3cf;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.55;
+    }
+
+    header, section, footer {
+      width: 100%;
+    }
+
+    .wrap {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand {
+      color: var(--gold);
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: 0;
+      text-decoration: none;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 14px;
+    }
+
+    a {
+      color: var(--blue);
+    }
+
+    .hero {
+      padding: 42px 0 46px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(280px, 440px);
+      gap: 30px;
+      align-items: center;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 640px;
+      color: var(--gold);
+      font-size: clamp(42px, 8vw, 78px);
+      line-height: .96;
+      letter-spacing: 0;
+    }
+
+    .lede {
+      max-width: 620px;
+      margin: 22px 0 0;
+      color: #e7edf5;
+      font-size: 20px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 26px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 10px 16px;
+      border: 2px solid var(--gold);
+      background: #1f2631;
+      color: var(--text);
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .button.secondary {
+      border-color: var(--blue);
+      color: var(--blue);
+    }
+
+    .hero-art {
+      width: 100%;
+      border: 2px solid var(--gold);
+      background: #080a0d;
+      image-rendering: auto;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, .35);
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 28px;
+    }
+
+    .stat {
+      min-height: 72px;
+      padding: 12px;
+      border: 1px solid var(--line);
+      background: var(--panel);
+    }
+
+    .stat strong {
+      display: block;
+      color: var(--green);
+      font-size: 18px;
+    }
+
+    .stat span {
+      color: var(--muted);
+      font-size: 12px;
+      text-transform: uppercase;
+    }
+
+    section {
+      padding: 42px 0;
+    }
+
+    h2 {
+      margin: 0 0 18px;
+      color: var(--gold);
+      font-size: 30px;
+      letter-spacing: 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      min-height: 158px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      background: var(--panel);
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+      color: #ffffff;
+      font-size: 18px;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .callout {
+      padding: 22px;
+      border: 2px solid var(--pink);
+      background: var(--panel-2);
+    }
+
+    footer {
+      padding: 30px 0 44px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    footer .wrap {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 800px) {
+      .hero-grid, .grid, .stats {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 28px;
+      }
+
+      .links {
+        justify-content: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav>
+        <a class="brand" href="./">Idle Repo Empire</a>
+        <div class="links" aria-label="Site links">
+          <a href="./support.html">Support</a>
+          <a href="./privacy.html">Privacy</a>
+          <a href="./live-ops.html">Live Ops</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Start with junk. Build the auction empire.</h1>
+          <p class="lede">Idle Repo Empire is an 8-bit idle tycoon where every find can become cash, a restoration project, an auction win, or a long-term garage prize.</p>
+          <div class="actions">
+            <a class="button" href="./support.html">Get Support</a>
+            <a class="button secondary" href="./privacy.html">Privacy Policy</a>
+          </div>
+          <div class="stats" aria-label="Game feature summary">
+            <div class="stat"><strong>Collect</strong><span>Cars, boats, aircraft</span></div>
+            <div class="stat"><strong>Restore</strong><span>Invest for upside</span></div>
+            <div class="stat"><strong>Auction</strong><span>Sell when ready</span></div>
+            <div class="stat"><strong>Upgrade</strong><span>Grow the yard</span></div>
+          </div>
+        </div>
+        <img class="hero-art" src="./assets/idle-repo-empire-key-art-16x9.png" alt="8-bit tow truck and vehicle yard key art for Idle Repo Empire">
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>Play The Market</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Repo New Finds</h3>
+            <p>Tap into a growing catalog of vehicles and equipment, from junk cars to rare high-value hauls.</p>
+          </div>
+          <div class="card">
+            <h3>Choose The Exit</h3>
+            <p>Scrap for quick cash, auction for upside, restore damaged finds, or hold favorites in the garage.</p>
+          </div>
+          <div class="card">
+            <h3>Watch The Economy</h3>
+            <p>Market shifts and event timing make the best sale moment feel like a real decision.</p>
+          </div>
+          <div class="card">
+            <h3>Hire A Crew</h3>
+            <p>Bring on named crew with wages, contracts, traits, drawbacks, and progression milestones.</p>
+          </div>
+          <div class="card">
+            <h3>Prestige With Purpose</h3>
+            <p>Build toward bigger regions while protected garage slots keep your favorite finds meaningful.</p>
+          </div>
+          <div class="card">
+            <h3>Play In Short Bursts</h3>
+            <p>Check the yard, collect a few finds, run auctions, complete challenges, and come back stronger.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="callout">
+          <h2>Optional Rewards, No Account Required</h2>
+          <p>Idle Repo Empire does not require a login. Rewarded ads and in-app purchases are optional. Apple Watch and HealthKit step bonuses are optional gameplay boosts and are not required to play.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Copyright © 2026 Ambient Studios</span>
+      <span><a href="./support.html">Support</a> · <a href="./privacy.html">Privacy Policy</a></span>
+    </div>
+  </footer>
+</body>
+</html>

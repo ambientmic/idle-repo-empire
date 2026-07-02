@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Idle Repo Empire Live Ops</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #101419;
+      color: #f4efe6;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 32px;
+    }
+    p, li {
+      line-height: 1.5;
+      color: #d2d8de;
+    }
+    .panel {
+      background: #1a2129;
+      border: 2px solid #e2b24a;
+      padding: 18px;
+      margin-top: 18px;
+    }
+    a {
+      color: #6fd3ff;
+    }
+    code {
+      color: #8ff0b3;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Idle Repo Empire Live Ops</h1>
+    <p>This site hosts the current live-ops config for the game.</p>
+
+    <div class="panel">
+      <p><strong>Config URL</strong></p>
+      <p><a href="./live-ops.json">live-ops.json</a></p>
+      <p>The app fetches this URL when it is configured in the app bundle. Debug builds can still override the URL in-app.</p>
+    </div>
+
+    <div class="panel">
+      <p><strong>Current intent</strong></p>
+      <ul>
+        <li>Keep all values aligned with the current build baseline</li>
+        <li>Slow the market refresh pace down for the first remote-config test</li>
+        <li>Track every balance revision in git history</li>
+      </ul>
+    </div>
+
+    <div class="panel">
+      <p><strong>Review links</strong></p>
+      <ul>
+        <li><a href="./">Marketing Home</a></li>
+        <li><a href="./privacy.html">Privacy Policy</a></li>
+        <li><a href="./support.html">Support</a></li>
+      </ul>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "revision": "release-market-60s-001",
+  "updatedAt": "2026-05-31T15:45:00Z",
+  "minimumSupportedBuild": 14,
+  "launch": {
+    "showSyncOverlayOnColdStart": true,
+    "requestTimeoutSeconds": 4
+  },
+  "market": {
+    "tickIntervalSeconds": 60
+  },
+  "flags": {
+    "liveMarketEnabled": true,
+    "randomEventsEnabled": true,
+    "scheduledEventsEnabled": true
+  },
+  "scheduledEvent": {
+    "isEnabled": false,
+    "code": "",
+    "startAt": null,
+    "endAt": null,
+    "headline": null,
+    "summary": null
+  }
+}
