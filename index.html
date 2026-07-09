@@ -130,6 +130,76 @@
       box-shadow: 0 20px 60px rgba(0, 0, 0, .35);
     }
 
+    .preview-band {
+      background: #10161f;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .preview-grid {
+      display: grid;
+      grid-template-columns: minmax(260px, 380px) minmax(0, 1fr);
+      gap: 30px;
+      align-items: center;
+    }
+
+    .phone-frame {
+      max-width: 340px;
+      margin: 0 auto;
+      padding: 10px;
+      border: 2px solid #384352;
+      border-radius: 34px;
+      background: #05070a;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, .45);
+    }
+
+    .preview-video {
+      display: block;
+      width: 100%;
+      aspect-ratio: 886 / 1920;
+      border: 1px solid #1e2631;
+      border-radius: 24px;
+      background: #000;
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--green);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .availability-panel {
+      padding: 22px;
+      border: 2px solid var(--gold);
+      background: #161c26;
+    }
+
+    .availability-panel p {
+      color: var(--muted);
+      margin: 0 0 18px;
+    }
+
+    .store-status {
+      display: inline-flex;
+      align-items: center;
+      min-height: 52px;
+      padding: 12px 18px;
+      border: 1px solid #5a6473;
+      border-radius: 10px;
+      background: #070a0e;
+      color: #ffffff;
+      font-size: 17px;
+      font-weight: 800;
+    }
+
+    .store-note {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
     .stats {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -212,7 +282,7 @@
     }
 
     @media (max-width: 800px) {
-      .hero-grid, .grid, .stats {
+      .hero-grid, .preview-grid, .grid, .stats {
         grid-template-columns: 1fr;
       }
 
@@ -258,6 +328,33 @@
           </div>
         </div>
         <img class="hero-art" src="./assets/idle-repo-empire-key-art-16x9.png" alt="8-bit tow truck and vehicle yard key art for Idle Repo Empire">
+      </div>
+    </section>
+
+    <section class="preview-band">
+      <div class="wrap preview-grid">
+        <div class="phone-frame" aria-label="Idle Repo Empire gameplay preview">
+          <video
+            class="preview-video"
+            controls
+            playsinline
+            preload="metadata"
+            poster="./app-store-assets/screenshots/previews/idle-repo-app-preview-6-5-poster.jpg">
+            <source src="./app-store-assets/screenshots/previews/idle-repo-app-preview-6-5-886x1920.mp4" type="video/mp4">
+            Your browser does not support the gameplay preview video.
+          </video>
+        </div>
+
+        <div>
+          <p class="eyebrow">Gameplay Preview</p>
+          <h2>Repo, restore, auction, upgrade, repeat.</h2>
+          <div class="availability-panel">
+            <h3>Coming Soon To The App Store</h3>
+            <p>Idle Repo Empire is being prepared for iPhone with Apple Watch companion support. The App Store link will appear here as soon as the listing is approved and ready for public release.</p>
+            <div class="store-status" aria-label="Coming soon to the App Store">Coming Soon To The App Store</div>
+            <div class="store-note">Launch availability is pending App Store review.</div>
+          </div>
+        </div>
       </div>
     </section>
 
